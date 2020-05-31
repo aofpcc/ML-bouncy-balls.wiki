@@ -36,11 +36,7 @@ So, node 1 for jump or not. 2 for left or right.
 It uses Genetic algorithms to upgrade those models to be decent to solve
 the problem.
 
-![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-1.png "gen-1") ![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-1-more.png "gen-1-more") ![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-1-last-long.png "gen-1-last-long")
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-3.png "/>
-</p>
+![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-1.png "gen-1") ![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-1-more.png "gen-1-more") ![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-1-last-long.png "gen-1-last-long") ![](https://raw.githubusercontent.com/aofpcc/ML-bouncy-balls/master/documents/gen-3.png "gen-3")
 
 4. Until I get best one. 
 
