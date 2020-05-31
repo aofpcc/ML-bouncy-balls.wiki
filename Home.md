@@ -4,6 +4,6 @@
 Please check the link below
 ```
 
-* [Preparing](https://github.com/aofpcc/ML-bouncy-balls/wiki/Preparing)
+* [Preparation](https://github.com/aofpcc/ML-bouncy-balls/wiki/Preparation)
 * [Training](https://github.com/aofpcc/ML-bouncy-balls/wiki/Training)
 * [Installation and Run](https://github.com/aofpcc/ML-bouncy-balls/wiki/Installation-and-Run)
