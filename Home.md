@@ -4,4 +4,4 @@
 Please check the link below
 ```
 
-* [Documentation](https://github.com/aofpcc/ML-bouncy-balls/wiki/Documentation)
+* [Preparing](https://github.com/aofpcc/ML-bouncy-balls/wiki/Preparing)
