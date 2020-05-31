@@ -1,4 +1,4 @@
-# In this page, I'll show some problems and what I have done a bit.
+## In this page, I'll show some problems and what I have done a bit.
 
 * First, this is the main screen. I made it not too white, so I added some grid.
 
